@@ -1,0 +1,4 @@
+# Generated reports may contain tenant data - never commit them
+output/
+*.csv
+!samples/*.csv
