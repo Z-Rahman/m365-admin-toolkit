@@ -1,0 +1,4 @@
+"Sku","Status","Purchased","Assigned","Available","UnusedPct","Suspended","Warning","Flag"
+"O365_BUSINESS_PREMIUM","Enabled","120","94","26","21.7","0","0","UNDER-USED"
+"EXCHANGESTANDARD","Enabled","40","38","2","5","0","0","OK"
+"POWER_BI_PRO","Enabled","10","11","-1","-10","0","0","OVER-ALLOCATED"

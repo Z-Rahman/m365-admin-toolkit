@@ -1,0 +1,3 @@
+"Domain","SPF","DKIM","DMARC","Grade","SpfRecord","DmarcRecord"
+"contoso.com","OK","OK","OK (reject)","A","v=spf1 include:spf.protection.outlook.com -all","v=DMARC1; p=reject; rua=mailto:dmarc@contoso.com"
+"fabrikam.com","INVALID (multiple records)","MISSING","MONITOR ONLY (p=none)","F","v=spf1 include:spf.protection.outlook.com ~all | v=spf1 include:_spf.example.net ~all","v=DMARC1; p=none"

@@ -1,0 +1,4 @@
+"DeviceName","User","OperatingSystem","OsVersion","Ownership","ComplianceState","Encrypted","LastSync","Issues","NeedsAttention"
+"CON-LT-0142","j.reyes@contoso.com","Windows","10.0.19045.4651","company","noncompliant","False","10/30/2026 8:12:00 AM","Non-compliant; No sync in 14+ days; Not encrypted","True"
+"CON-IPAD-07","a.chen@contoso.com","iOS","17.6.1","company","inGracePeriod","True","11/25/2026 3:40:00 PM","Grace period","True"
+"CON-LT-0210","m.patel@contoso.com","Windows","10.0.26100.2314","company","compliant","True","11/26/2026 9:01:00 AM","","False"

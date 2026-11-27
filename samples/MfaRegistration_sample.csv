@@ -1,0 +1,5 @@
+"UserPrincipalName","DisplayName","IsAdmin","MfaRegistered","MfaCapable","PasswordlessCapable","SsprRegistered","DefaultMfaMethod","MethodsRegistered","Risk"
+"it.admin@contoso.com","IT Admin","True","False","False","False","False","none","password","CRITICAL"
+"j.reyes@contoso.com","Jordan Reyes","False","False","False","False","True","none","password; email","HIGH"
+"a.chen@contoso.com","Alex Chen","False","True","True","False","True","microsoftAuthenticatorPush","microsoftAuthenticatorPush; mobilePhone","OK"
+"m.patel@contoso.com","Maya Patel","True","True","True","True","True","microsoftAuthenticatorPush","microsoftAuthenticatorPush; fido2","OK"
